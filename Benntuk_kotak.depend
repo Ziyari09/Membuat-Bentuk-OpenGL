@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1777685941 source:e:\c++\benntuk_kotak\main.c
+	<windows.h>
+	<GL/gl.h>
+	<GL/glut.h>
+
